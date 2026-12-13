@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>LANTERN REACH — One Dawn, One Basket</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="shell">
+  <header id="topbar">
+    <div id="brand">
+      <div id="brand-mark" aria-hidden="true"></div>
+      <div>
+        <h1>LANTERN REACH</h1>
+        <p>One dawn, one basket — read the water, land the day</p>
+      </div>
+    </div>
+    <section id="hud" aria-label="Day status">
+      <div class="stat"><span>DAY</span><strong id="hud-day">1</strong></div>
+      <div class="stat"><span>TIME</span><strong id="hud-time">Dawn</strong></div>
+      <div class="stat"><span>CASTS LEFT</span><strong id="hud-casts">15</strong></div>
+      <div class="stat hot"><span>CATCH</span><strong id="hud-catch">0 fish</strong></div>
+      <div class="stat gold"><span>BASKET WORTH</span><strong id="hud-worth">0c</strong></div>
+      <div class="stat gold"><span>COINS</span><strong id="hud-coins">25c</strong></div>
+    </section>
+  </header>
+
+  <section id="stage">
+    <div id="board-wrap">
+      <canvas id="board" width="920" height="560" aria-label="Lantern Reach fishing lake"></canvas>
+      <div id="banner" hidden></div>
+    </div>
+
+    <aside id="side">
+      <div class="panel" id="spot-panel">
+        <div class="panel-head"><h2 id="spot-name">1 · Reed Shallows</h2><span id="bait-name">Bait: Worm ×∞</span></div>
+        <p id="spot-tip">Perch and carp cruise the warm reeds at dawn. Cast short, fish shallow.</p>
+        <div class="buttons">
+          <button id="btn-spot" type="button">Change spot (1/2/3)</button>
+          <button id="btn-bait" type="button">Change bait (Q)</button>
+        </div>
+      </div>
+
+      <div class="panel" id="log-panel">
+        <div class="panel-head"><h2>BASKET LOG</h2><span id="log-total">day worth 0c</span></div>
+        <ul id="catch-log"><li class="empty">No fish yet — the basket is listening.</li></ul>
+      </div>
+
+      <div class="panel" id="order-panel">
+        <div class="panel-head"><h2>TODAY'S ORDERS</h2><span id="order-bonus">bonus coins</span></div>
+        <ul id="order-list"></ul>
+      </div>
+
+      <div class="panel" id="shop-panel">
+        <div class="panel-head"><h2>LANTERN SHOP</h2><span id="shop-coins">25c</span></div>
+        <div id="shop-list"></div>
+      </div>
+
+      <div class="panel" id="controls-panel">
+        <h2>HOW TO FISH</h2>
+        <ul>
+          <li><b>Mouse</b> aim · <b>hold + release</b> cast</li>
+          <li><b>W / S</b> raise / sink the lure · <b>click</b> strike on the bite!</li>
+          <li><b>Hold</b> to reel · <b>A / D</b> lean with the fish's run</li>
+          <li>Keep tension in the green — red snaps, slack frees</li>
+        </ul>
+        <div class="buttons">
+          <button id="btn-help" type="button">Help (H)</button>
+          <button id="btn-pause" type="button">Pause (P)</button>
+          <button id="btn-sound" type="button">Sound: on</button>
+        </div>
+      </div>
+    </aside>
+  </section>
+
+  <footer id="ticker">
+    <span id="ticker-text">Aim with the mouse, hold to charge the cast, release to throw. Fish bite at their own depth — watch the bobber, strike on the dip.</span>
+  </footer>
+</main>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
